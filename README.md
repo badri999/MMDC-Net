@@ -1,8 +1,23 @@
 # Multi Modal Depth Completion Network
 
-Official Pytorch implementation of the depth completion framework published in Optics and Lasers in Engineering.
+**MMDC-Net** fills gaps in 3D scans of reflective surfaces while preserving reliable depth measurements.
 
-**Paper:** [https://doi.org/10.1016/j.optlaseng.2025.109587](https://doi.org/10.1016/j.optlaseng.2025.109587)
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/mmdc_net_still.webp">
+    <img src="assets/mmdc_net_demo.webp" width="800" alt="MMDC-Net combines sparse depth, a grayscale image and relative depth to recover the missing surface of a reflective hard drive platter.">
+  </picture>
+  <br>
+  <em>In this hard drive scan, silver shows 57,726 measured points and red shows 76,547 inferred points.</em>
+</p>
+
+<p align="center">
+  <a href="assets/mmdc_net_demo.mp4?raw=true">Download MP4 (25 s, 720p)</a> ·
+  <a href="model/circularkernel_2_5.py">Model code</a> ·
+  <a href="model/inference_script.py">Inference script</a>
+</p>
+
+Official PyTorch implementation of [Application-driven multi-modal depth completion in fringe projection profilometry](https://doi.org/10.1016/j.optlaseng.2025.109587), published in *Optics and Lasers in Engineering*.
 
 ## Overview
 
