@@ -5,6 +5,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/mmdc_net_still.webp">
+    <source type="image/avif" srcset="assets/mmdc_net_demo.avif">
     <img src="assets/mmdc_net_demo.webp" width="800" alt="MMDC-Net combines sparse depth, a grayscale image and relative depth to recover the missing surface of a reflective hard drive platter.">
   </picture>
   <br>
